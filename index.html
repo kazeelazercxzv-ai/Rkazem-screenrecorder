@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rkazem - Android screen recorder project</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#0b0b0f] text-zinc-100 min-h-screen">
+<main class="max-w-2xl mx-auto px-5 py-12">
+  <div class="flex items-center gap-4">
+    <div class="w-14 h-14 rounded-full bg-[#ff3b47] grid place-items-center">
+      <div class="w-5 h-5 rounded-full bg-white"></div>
+    </div>
+    <div>
+      <h1 class="text-3xl font-bold">Rkazem</h1>
+      <p class="text-zinc-400">Low-lag native Android screen recorder</p>
+    </div>
+  </div>
+
+  <section class="mt-8 grid grid-cols-3 gap-3 text-center">
+    <div class="rounded-2xl border-2 border-[#ff3b47] bg-[#2a1518] p-4">
+      <div class="font-bold">Smooth</div><div class="text-xs text-zinc-400">720p · 60 fps<br>8 Mbps</div>
+      <div class="text-[10px] mt-1 text-[#ff3b47]">DEFAULT</div>
+    </div>
+    <div class="rounded-2xl border border-zinc-700 bg-[#17171d] p-4">
+      <div class="font-bold">Sharp</div><div class="text-xs text-zinc-400">1080p · 30 fps<br>10 Mbps</div>
+    </div>
+    <div class="rounded-2xl border border-zinc-700 bg-[#17171d] p-4">
+      <div class="font-bold">Lite</div><div class="text-xs text-zinc-400">540p · 60 fps<br>5 Mbps</div>
+    </div>
+  </section>
+
+  <section class="mt-8 rounded-2xl border border-zinc-800 bg-[#17171d] p-5">
+    <h2 class="font-semibold mb-3">Pipeline (zero CPU copies)</h2>
+    <p class="text-sm text-zinc-300 font-mono leading-relaxed">MediaProjection → VirtualDisplay → MediaCodec (AVC, CBR, Surface input) → MediaMuxer → MediaStore (Movies/Rkazem)</p>
+    <p class="text-sm text-zinc-400 mt-3">Audio: AudioPlaybackCaptureConfiguration and/or microphone → AAC-LC 128 kbps, 44.1 kHz stereo, on its own thread, sharing the same monotonic clock as the video.</p>
+  </section>
+
+  <section class="mt-6 rounded-2xl border border-zinc-800 bg-[#17171d] p-5">
+    <h2 class="font-semibold mb-3">Build from your phone</h2>
+    <ol class="list-decimal list-inside space-y-2 text-sm text-zinc-300">
+      <li>Push this repository to GitHub.</li>
+      <li>Open the <b>Actions</b> tab and run <b>Build Rkazem</b> (it also runs on every push).</li>
+      <li>Download the <b>Rkazem-APK</b> artifact, unzip it and install the APK.</li>
+      <li>On first launch follow the HyperOS tip: Battery saver → No restrictions.</li>
+    </ol>
+  </section>
+
+  <section class="mt-6 rounded-2xl border border-zinc-800 bg-[#17171d] p-5">
+    <h2 class="font-semibold mb-3">Project files</h2>
+    <ul class="text-xs font-mono text-zinc-400 space-y-1">
+      <li>settings.gradle.kts</li>
+      <li>build.gradle.kts</li>
+      <li>gradle.properties</li>
+      <li>app/build.gradle.kts</li>
+      <li>app/src/main/AndroidManifest.xml</li>
+      <li>app/src/main/java/com/rkazem/recorder/MainActivity.kt</li>
+      <li>app/src/main/java/com/rkazem/recorder/RecorderService.kt</li>
+      <li>.github/workflows/build.yml</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
